@@ -39,7 +39,7 @@ ParcheId (ID del Parche al que pertenece el Asistente)
 Dias (Días en los que participará el Asistente en el evento)
 
 
-# 3. Tecnologías Utilizadas:
+# Tecnologías Utilizadas:
 La aplicación será desarrollada como una aplicación móvil, con el backend implementado utilizando Spring Boot y la base de datos gestionada con MySQL. El frontend se construirá utilizando React Native, lo que permitirá el desarrollo de aplicaciones nativas tanto para iOS como para Android.
 
 
